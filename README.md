@@ -1,15 +1,9 @@
-Sistema de Agendamento - Barbearia
+## Sistema de Agendamento - Barbearia
 
-Funcionalidades
+## Funcionalidades
 
 - Cadastro de clientes
 - Definição de horários
 - Remoção de clientes
 - Validação de horários duplicados
 - Armazenamento local (localStorage)
-
-Tecnologias utilizadas
-
-- HTML
-- CSS
-- JavaScript
